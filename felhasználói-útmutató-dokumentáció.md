@@ -3,7 +3,7 @@
 1.  ### Létrehozunk egy mappát az asztalon, amibe majd beletesszük a program file-t
 2.  ### Ebbe az előbbiekben létrehozott mappába, belekell tennünk egy képet arról a személyről, aki majd feltudja oldani a tükröt, valamint a program file-t
 3.  ### Telepítenünk kell az összes module-t amely a fejlesztői dokumentáció-ban van leírva, ezt úgy tudjuk megtenni, hogy megnyitunk egy terminált és oda beírjuk azt, hogy sudo pip3 install modulneve és ezt az összes modullal megtesszük
-4. ### Ezt követően megnyitjuk a letöltött okostükör programunkat  a mappánkból pycharmmal
+4. ### Ezt követően megnyitjuk a letöltött okostükör programunkat  a mappánkból úgy hogy társítjuk txt file nak így megtudjuk tekinteni a kódot és tudunk rajta szerkeszteni is
 5. ### Megtekintjük hogy valami alá van e húzva pirossal a module-k importálásánál ha igen, akkor megtekintjük a fejlesztői dokumentációt, hogy mindent tényleg telepítettünk e megfelelően
 6. ### Hozzákell kell csatlakoztatni egy kamerát vagy webkamerát a Raspberrypi-hoz
 7. ### Felkell legyen telepítve a raspberrypi-ra sqlite3 és az sqlitebrowser amit ismételten a fejlesztői dokumentációt megtekintve megtudunk tenni
@@ -24,3 +24,4 @@
 22. ### password változóba megadjuk azt a jelszót, amely a küldő email címhez vonatkozik
 23. ### Fontos beállítani a küldő email címnél a biztonsági beállításoknál, hogy ki legyenek kapcsolva amennyire, csak lehet, hogy a program kapjon engedélyt, hogy automatikusan emailt tudjon küldeni
 24. ### programban van egy sor: 'Itt megadhatjuk zároljelben hogy milyen üzenetet szeretnénk küldeni' ez alatti változóban megadjuk '' között azt az üzenetet amit elszeretnénk küldeni, hogyha az eredetin akarnánk esetleg változtatni
+25. ### Majd pedig ctrl+s gombok lenyomásával elmentjük ezt a py file-t amit txt formátumban nyitottunk meg
