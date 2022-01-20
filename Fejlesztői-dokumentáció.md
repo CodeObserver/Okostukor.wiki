@@ -139,7 +139,9 @@
 <br />
 
 ## Ha esetleg nem lenne feltelepítve a pip3 a raspberrypi-ra
-akkor ezzel a parancsal megtudjuk tenni: sudo apt-get install python3-pip
+
+### akkor ezzel a parancsal megtudjuk tenni: sudo apt-get install python3-pip
+
 <br />
 
 ## Hogy feltudjunk telepíteni egy adott module-t
