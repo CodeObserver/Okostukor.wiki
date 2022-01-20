@@ -149,7 +149,7 @@
 ### Ezt a parancsot kell beírni: 
 ### sudo pip3 install modulneve
 
-##Konkrét példák:
+## Konkrét példák:
 
 ### pip3 install dlib
 
